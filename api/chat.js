@@ -48,7 +48,7 @@ module.exports = async (req, res) => {
     }
     res.end();
   } catch (e) {
-    if (!res.headersSent) sendJson(res, 502, { error: "API server tak request nahi gayi.", hint: "CLIProxyAPI aur tunnel chal rahe hain? BASE URL sahi hai? " + BASE, detail: String((e && e.message) || e) });
+    if (!res.headersSent) sendJson(res, 502, { error: "API server tak request nahi gayi.", hint: "AI server tak connection nahi ban paya. Thodi der baad dobara try karo.", detail: String((e && e.message) || e) });
     else res.end();
   } finally {
     chatEnded();

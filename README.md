@@ -35,3 +35,11 @@ npx vercel dev
 ```
 
 Env vars ke liye `.env.example` ko `.env.local` bana kar values dalo.
+
+## v3 — Glassmorphism redesign (2026-12-04)
+
+- Glassmorphism UI: frosted glass panels, animated gradient-mesh background, glass sidebar/composer/bubbles/modals, dark + light themes.
+- Fully responsive (mobile drawer, stacked compare columns, safe-area composer).
+- Backend state machine: ready / setup-pending / token-required / unreachable, each with Hinglish banner + retry — UI never sticks on loading.
+- Export (JSON, all chats) + MD export; Import round-trips the JSON export.
+- Settings: optional Backend URL override + access token (localStorage only).

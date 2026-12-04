@@ -1,0 +1,1 @@
+{"description":"OrbChat chat app — Vercel serverless port of CLI Proxy Chat v2.1 (UI + /api proxy to CLIProxyAPI)","engines":{"node":">=18"},"name":"orbchat-vercel","private":true,"version":"1.0.0"}
